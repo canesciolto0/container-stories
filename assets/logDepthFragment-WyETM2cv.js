@@ -1,4 +1,0 @@
-import{in as e}from"./forme-DX_21R9D.js";var t=`logDepthFragment`,n=`#ifdef LOGARITHMICDEPTH
-fragmentOutputs.fragDepth=log2(fragmentInputs.vFragmentDepth)*uniforms.logarithmicDepthConstant*0.5;
-#endif
-`;e.IncludesShadersStoreWGSL[t]||(e.IncludesShadersStoreWGSL[t]=n);var r={name:t,shader:n};export{r as t};

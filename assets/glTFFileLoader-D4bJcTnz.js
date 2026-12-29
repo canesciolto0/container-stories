@@ -1,1 +1,0 @@
-import{a,i,n,o as e,r,t}from"./glTFFileLoader.pure-Bk4f7NdQ.js";e();export{t as GLTFFileLoader,n as GLTFLoaderAnimationStartMode,r as GLTFLoaderCoordinateSystemMode,i as GLTFLoaderDefaultOptions,a as GLTFLoaderState,e as RegisterGLTFFileLoader};
